@@ -38,4 +38,4 @@ design_marks=float(input("Enter Design marks: "))
 
 
 final_report=student_report(name,backend_marks, frontend_marks, design_marks)
-print(final_report)git 
+print(final_report)
